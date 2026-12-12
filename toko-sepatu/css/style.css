@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:'Segoe UI',sans-serif;background:#f1f4f9;color:#111827}
+nav{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:#0b0d12;padding:14px 20px;border-bottom:3px solid #3b82f6;color:#fff}
+nav a{color:#cbd5e1;text-decoration:none}nav a:hover{color:#60a5fa}
+main{padding:20px;max-width:1100px;margin:auto}h1{color:#1d4ed8}
+button,.btn{background:#1d4ed8;color:#fff;border:0;border-radius:8px;padding:8px 14px;text-decoration:none;cursor:pointer;display:inline-block}
+.merah{background:#b3382c}
+input,select{padding:9px;border:1px solid #cbd5e1;border-radius:8px}
+.kartu{background:#fff;padding:20px;border-radius:14px;border-top:4px solid #3b82f6;max-width:520px}
+.kartu label{display:block;margin-bottom:12px}.kartu label input,.kartu label select{display:block;width:100%}
+.kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:#fff}
+th{background:#0b0d12;color:#fff}th,td{padding:10px;text-align:left;border-bottom:1px solid #dde3ee;white-space:nowrap}
+td form{display:inline}
+.err{background:#fde8e5;color:#9b2c20;padding:10px;border-radius:8px}
+.login{min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#05060a,#1d4ed8)}
+.login form{width:100%;max-width:360px}
